@@ -1,0 +1,14 @@
+pwd
+mkdir test1
+cd test1
+cd test1
+cd test1
+touch file.txt
+echo 'line 1' >> file.txt
+echo 'line 2' >> file.txt
+echo 'line 3' >> file.txt
+cat file.txt
+grep 'line' file.txt
+curl -X GET 'https://petstore.swagger.io/v2/pet/findByStatus?status=available,pending,sold'
+grep 'line' file.txt
+curl -X GET 'https://petstore.swagger.io/v2/pet/findByStatus?status=available,pending,sold'
